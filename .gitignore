@@ -1,0 +1,15 @@
+# Unity: папки, которые Unity создаёт сам
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+MemoryCaptures/
+Build/
+Builds/
+
+# Файлы IDE, которые Unity пересоздаёт
+.vs/
+*.csproj
+*.sln
+*.user
